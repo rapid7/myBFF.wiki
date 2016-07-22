@@ -2,21 +2,19 @@ myBFF
 
 myBFF is easy to use. 
 
-`usage: myBFF.py [-h] --host HOST [-u USERNAME] [-p PASSWORD] [--domain DOMAIN]
-                [-U USERFILE] [-t THREADS] [-o OUTPUT] [--vhost VHOST]
+    usage: myBFF.py [-h] --host HOST [-u USERNAME] [-p PASSWORD] [--domain DOMAIN] [-U USERFILE] [-t THREADS] [-o OUTPUT] [--vhost VHOST]
 
-optional arguments:
-  -h, --help       show this help message and exit
+    optional arguments:
+      -h, --help       show this help message and exit
 
-inputs:
-  --host HOST      Host to test against
-  -u USERNAME      Username
-  -p PASSWORD      Password
-  --domain DOMAIN  Domain (Used for domain logins)
-  -U USERFILE      File containing Usernames
-  -o OUTPUT        File to output results to.
-  --vhost VHOST    Virtual Directory (i.e., for rapid7.com/owa enter owa).
-                   This is used for fingerprinting purposes only.`
+    inputs:
+      --host HOST      Host to test against
+      -u USERNAME      Username
+      -p PASSWORD      Password
+      --domain DOMAIN  Domain (Used for domain logins)
+      -U USERFILE      File containing Usernames
+      -o OUTPUT        File to output results to.
+      --vhost VHOST    Virtual Directory (i.e., for rapid7.com/owa enter owa).
 
 Example:
 
